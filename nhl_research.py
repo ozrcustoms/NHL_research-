@@ -457,3 +457,5 @@ def collect_once() -> None:
                 try:
                     pbp = get_json(
                         f"{NHL_BASE}/gamecenter/{game_id}/play-by-play"
+                        if __name__ == "__main__":
+    main()
