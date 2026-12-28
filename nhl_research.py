@@ -456,4 +456,4 @@ def collect_once() -> None:
             if state in {"LIVE", "CRIT", "FINAL", "OFF"}:
                 try:
                     pbp = get_json(
-                        f"{NHL_BASE}/game
+                        f"{NHL_BASE}/gamecenter/{game_id}/play-by-play"
